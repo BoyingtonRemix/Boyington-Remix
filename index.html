@@ -313,55 +313,6 @@ h1{
   text-align:center;
 }
 
-.visit-tile{
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  gap:4px;
-  position:relative;
-  overflow:hidden;
-  min-height:92px;
-  padding:14px 12px;
-}
-
-.visit-tile::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(135deg, rgba(212,175,55,0.12), transparent 45%);
-  pointer-events:none;
-}
-
-.visit-tile .visit-label,
-.visit-tile .visit-count,
-.visit-tile .visit-sub{
-  width:100%;
-}
-
-.visit-tile .visit-label{
-  color:var(--gold-light);
-  font-size:0.72rem;
-  letter-spacing:0.16em;
-  text-transform:uppercase;
-  opacity:0.88;
-}
-
-.visit-tile .visit-count{
-  font-size:1.82rem;
-  line-height:1;
-  font-weight:900;
-  color:#fff;
-  letter-spacing:0.03em;
-}
-
-.visit-tile .visit-sub{
-  color:var(--muted);
-  font-size:0.78rem;
-  letter-spacing:0.08em;
-  text-transform:uppercase;
-}
-
 .world-mini{
   margin-top:16px;
   padding:16px;
@@ -719,11 +670,6 @@ footer{
   }
 }
 
-@media(max-width:700px){
-  .visit-tile{
-    display:none !important;
-  }
-}
 
 
 /* ===== BOYINGTON VIDEO BANNER ===== */
@@ -759,8 +705,6 @@ footer{
 }
 </style>
 
-<script data-goatcounter="https://boyingtonremix.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
 </head>
 
 <body>
@@ -922,11 +866,6 @@ footer{
      Groupe Facebook DJ
   </a>
 
-  <div class="social-link is-wide visit-tile" aria-label="Compteur de visites du site">
-    <span class="visit-label">VISIT</span>
-    <span class="visit-count" id="siteVisitCount">--</span>
-    <span class="visit-sub">GoatCounter</span>
-  </div>
 </div>
       <div class="world-mini">
         <div class="world-mini-head">
@@ -1048,35 +987,6 @@ footer{
 
 <script>
 
-async function loadSiteVisitCounter() {
-  const counterEl = document.getElementById('siteVisitCount');
-  if (!counterEl) return;
-
-  try {
-    const path =
-      (window.goatcounter &&
-       typeof window.goatcounter.get_data === 'function' &&
-       window.goatcounter.get_data() &&
-       window.goatcounter.get_data().p)
-        ? window.goatcounter.get_data().p
-        : location.pathname;
-
-    const response = await fetch(
-      'https://boyingtonremix.goatcounter.com/counter/' + encodeURIComponent(path) + '.json',
-      { cache: 'no-store' }
-    );
-
-    if (!response.ok) {
-      throw new Error('HTTP ' + response.status);
-    }
-
-    const data = await response.json();
-    counterEl.textContent = data.count || data.count_unique || '0';
-  } catch (error) {
-    counterEl.textContent = '0';
-  }
-}
-
 function updateDJWorldMatrix() {
   const now = new Date();
 
@@ -1130,8 +1040,6 @@ function updateDJWorldMatrix() {
 
 updateDJWorldMatrix();
 setInterval(updateDJWorldMatrix, 1000);
-loadSiteVisitCounter();
-setInterval(loadSiteVisitCounter, 60000);
 </script>
 </body>
 </html>
