@@ -346,14 +346,6 @@ h1{
   background:rgba(212,175,55,0.20);
   transform:translateY(-2px);
 }
-.tiktok-share-button{
-  margin-top:10px;
-  border-color:rgba(255,255,255,0.28);
-}
-.tiktok-share-button:hover{
-  background:linear-gradient(90deg,rgba(0,0,0,0.9),rgba(40,20,30,0.9));
-}
-
 .share-status{
   grid-column:1 / -1;
   min-height:1.2em;
@@ -920,11 +912,6 @@ footer{
   </button>
   <div class="share-status" id="shareBoyingtonStatus" role="status" aria-live="polite"></div>
 
-  <button class="share-button tiktok-share-button" type="button" id="shareTikTokButton" onclick="shareBoyingtonToTikTok()">
-    <span aria-hidden="true">♪</span> PARTAGER SUR TIKTOK
-  </button>
-  <div class="share-status" id="shareTikTokStatus" role="status" aria-live="polite"></div>
-
 </div>
       <div class="world-mini">
         <div class="world-mini-head">
@@ -1127,33 +1114,6 @@ async function shareBoyingtonSite() {
     if (error.name !== 'AbortError') {
       status.textContent = 'Le partage n’a pas abouti. Tu peux copier l’adresse du site.';
     }
-  }
-}
-
-async function shareBoyingtonToTikTok() {
-  const url = 'https://boyingtonremix.github.io/Boyington-Remix/';
-  const status = document.getElementById('shareTikTokStatus');
-
-  try {
-    if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(url);
-    } else {
-      const field = document.createElement('textarea');
-      field.value = url;
-      field.setAttribute('readonly', '');
-      field.style.position = 'absolute';
-      field.style.left = '-9999px';
-      document.body.appendChild(field);
-      field.select();
-      const copied = document.execCommand('copy');
-      field.remove();
-      if (!copied) throw new Error('Copie impossible');
-    }
-
-    status.textContent = 'Lien du site copié. TikTok va s’ouvrir. Colle le lien dans ta publication ou ta bio.';
-    window.open('https://www.tiktok.com/@boyingtonremixofficiel', '_blank', 'noopener,noreferrer');
-  } catch (error) {
-    status.textContent = 'Copie impossible. Voici le lien à partager : ' + url;
   }
 }
 
