@@ -9,10 +9,21 @@
 <meta name="author" content="Boyington Remix">
 <meta name="robots" content="index, follow">
 <meta property="og:title" content="Boyington Remix">
-<meta property="og:description" content="Official DJ Producer Website">
-<meta property="og:image" content="https://boyingtonremix.github.io/Boyington-Remix/couverture-principal.jpg">
+<meta property="og:description" content="Site officiel de Boyington Remix. DJ, producteur, remixes et créations musicales.">
+<meta property="og:image" content="https://boyingtonremix.github.io/Boyington-Remix/boyington-remix-partage.jpg?v=2">
+<meta property="og:image:alt" content="Visuel officiel de partage Boyington Remix">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:secure_url" content="https://boyingtonremix.github.io/Boyington-Remix/boyington-remix-partage.jpg?v=2">
 <meta property="og:url" content="https://boyingtonremix.github.io/Boyington-Remix/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Boyington Remix">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boyington Remix">
+<meta name="twitter:description" content="Site officiel de Boyington Remix. DJ, producteur, remixes et créations musicales.">
+<meta name="twitter:image" content="https://boyingtonremix.github.io/Boyington-Remix/boyington-remix-partage.jpg?v=2">
 
 <style>
 :root{
@@ -313,53 +324,34 @@ h1{
   text-align:center;
 }
 
-.visit-tile{
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  gap:4px;
-  position:relative;
-  overflow:hidden;
-  min-height:92px;
-  padding:14px 12px;
-}
-
-.visit-tile::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(135deg, rgba(212,175,55,0.12), transparent 45%);
-  pointer-events:none;
-}
-
-.visit-tile .visit-label,
-.visit-tile .visit-count,
-.visit-tile .visit-sub{
+.share-button{
   width:100%;
+  min-height:66px;
+  grid-column:1 / -1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  border-radius:14px;
+  border:1px solid rgba(212,175,55,0.55);
+  background:linear-gradient(135deg,rgba(212,175,55,0.20),rgba(255,255,255,0.04));
+  color:#f1cd63;
+  font:inherit;
+  font-weight:bold;
+  letter-spacing:0.06em;
+  cursor:pointer;
+  transition:0.2s ease;
 }
-
-.visit-tile .visit-label{
-  color:var(--gold-light);
-  font-size:0.72rem;
-  letter-spacing:0.16em;
-  text-transform:uppercase;
-  opacity:0.88;
+.share-button:hover{
+  background:rgba(212,175,55,0.20);
+  transform:translateY(-2px);
 }
-
-.visit-tile .visit-count{
-  font-size:1.82rem;
-  line-height:1;
-  font-weight:900;
-  color:#fff;
-  letter-spacing:0.03em;
-}
-
-.visit-tile .visit-sub{
+.share-status{
+  grid-column:1 / -1;
+  min-height:1.2em;
+  text-align:center;
   color:var(--muted);
-  font-size:0.78rem;
-  letter-spacing:0.08em;
-  text-transform:uppercase;
+  font-size:0.85rem;
 }
 
 .world-mini{
@@ -719,11 +711,6 @@ footer{
   }
 }
 
-@media(max-width:700px){
-  .visit-tile{
-    display:none !important;
-  }
-}
 
 
 /* ===== BOYINGTON VIDEO BANNER ===== */
@@ -759,8 +746,6 @@ footer{
 }
 </style>
 
-<script data-goatcounter="https://boyingtonremix.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
 </head>
 
 <body>
@@ -922,11 +907,11 @@ footer{
      Groupe Facebook DJ
   </a>
 
-  <div class="social-link is-wide visit-tile" aria-label="Compteur de visites du site">
-    <span class="visit-label">VISIT</span>
-    <span class="visit-count" id="siteVisitCount">--</span>
-    <span class="visit-sub">GoatCounter</span>
-  </div>
+  <button class="share-button" type="button" id="shareBoyingtonButton" onclick="shareBoyingtonSite()">
+    <span aria-hidden="true">↗</span> PARTAGER BOYINGTON REMIX
+  </button>
+  <div class="share-status" id="shareBoyingtonStatus" role="status" aria-live="polite"></div>
+
 </div>
       <div class="world-mini">
         <div class="world-mini-head">
@@ -1048,35 +1033,6 @@ footer{
 
 <script>
 
-async function loadSiteVisitCounter() {
-  const counterEl = document.getElementById('siteVisitCount');
-  if (!counterEl) return;
-
-  try {
-    const path =
-      (window.goatcounter &&
-       typeof window.goatcounter.get_data === 'function' &&
-       window.goatcounter.get_data() &&
-       window.goatcounter.get_data().p)
-        ? window.goatcounter.get_data().p
-        : location.pathname;
-
-    const response = await fetch(
-      'https://boyingtonremix.goatcounter.com/counter/' + encodeURIComponent(path) + '.json',
-      { cache: 'no-store' }
-    );
-
-    if (!response.ok) {
-      throw new Error('HTTP ' + response.status);
-    }
-
-    const data = await response.json();
-    counterEl.textContent = data.count || data.count_unique || '0';
-  } catch (error) {
-    counterEl.textContent = '0';
-  }
-}
-
 function updateDJWorldMatrix() {
   const now = new Date();
 
@@ -1128,10 +1084,41 @@ function updateDJWorldMatrix() {
   });
 }
 
+async function shareBoyingtonSite() {
+  const shareData = {
+    title: 'Boyington Remix',
+    text: 'Découvre Boyington Remix, ses créations, remixes et sa Web Radio.',
+    url: window.location.href
+  };
+  const status = document.getElementById('shareBoyingtonStatus');
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+      status.textContent = 'Partage effectué.';
+    } else if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(shareData.url);
+      status.textContent = 'Lien du site copié. Tu peux le partager.';
+    } else {
+      const field = document.createElement('textarea');
+      field.value = shareData.url;
+      field.setAttribute('readonly', '');
+      field.style.position = 'absolute';
+      field.style.left = '-9999px';
+      document.body.appendChild(field);
+      field.select();
+      const copied = document.execCommand('copy');
+      field.remove();
+      status.textContent = copied ? 'Lien du site copié. Tu peux le partager.' : 'Copie cette adresse pour partager le site : ' + shareData.url;
+    }
+  } catch (error) {
+    if (error.name !== 'AbortError') {
+      status.textContent = 'Le partage n’a pas abouti. Tu peux copier l’adresse du site.';
+    }
+  }
+}
+
 updateDJWorldMatrix();
 setInterval(updateDJWorldMatrix, 1000);
-loadSiteVisitCounter();
-setInterval(loadSiteVisitCounter, 60000);
 </script>
 </body>
 </html>
