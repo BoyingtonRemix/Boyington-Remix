@@ -651,6 +651,16 @@ footer{
   box-shadow:0 18px 60px rgba(0,0,0,0.45);
   display:block;
 }
+.dj-community-banner-link{
+  display:block;
+  cursor:pointer;
+  text-decoration:none;
+}
+.dj-community-banner-link:focus-visible{
+  outline:2px solid #d4af37;
+  outline-offset:4px;
+  border-radius:22px;
+}
 
 @media(max-width:1100px){
   .hero,
@@ -1015,16 +1025,22 @@ footer{
         </div>
       </div>
 
-      <video class="dj-community-banner"
-           autoplay
-           muted
-           loop
-           playsinline
-           webkit-playsinline
-           preload="metadata"
-           aria-label="Bannière vidéo animée DJs International">
-      <source src="djs-international-banniere-animee-sans-musique.mp4" type="video/mp4">
-    </video>
+      <a class="dj-community-banner-link"
+         href="https://www.facebook.com/groups/DjsSetMusicForPeople"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Rejoindre le groupe Facebook DJs Set Music For People">
+        <video class="dj-community-banner"
+               autoplay
+               muted
+               loop
+               playsinline
+               webkit-playsinline
+               preload="metadata"
+               aria-label="Bannière vidéo animée DJs International">
+          <source src="djs-international-banniere-animee-sans-musique.mp4" type="video/mp4">
+        </video>
+      </a>
     </div>
 
   </section>
