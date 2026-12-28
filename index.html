@@ -220,6 +220,7 @@ h1{
 
 .promo-image{aspect-ratio:1/1;}
 .studio-image{aspect-ratio:16/8;}
+.studio-video{height:auto; background:#000;} 
 
 .player-section{
   padding:18px;
@@ -801,9 +802,16 @@ footer{
           Studio Boyington Remix
         </div>
 
-        <img class="studio-image"
-             src="Studio-Console.jpg"
-             alt="Studio Boyington Remix">
+        <video class="studio-image studio-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               preload="metadata"
+               poster="Studio-Console.jpg"
+               aria-label="Animation du studio Boyington Remix">
+          <source src="Boyington_Remix_studio_console_anime_sans_musique.mp4" type="video/mp4">
+        </video>
       </div>
 
     </aside>
