@@ -142,6 +142,10 @@ h1{
   display:block;
   filter:drop-shadow(0 0 18px rgba(212,175,55,0.20));
 }
+.logo-video{
+  aspect-ratio:1 / 1;
+  background:transparent;
+}
 
 .hero-divider{
   width:420px;
@@ -760,10 +764,16 @@ footer{
           REMIX
         </h1>
 
-        <img class="logo"
-             src="logo-boyington.png"
-             alt="Boyington Remix"
-             width="420">
+        <video class="logo logo-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               preload="metadata"
+               poster="logo-boyington.png"
+               aria-label="Animation du logo Boyington Remix">
+          <source src="Boyington_Remix_vinyle_boucle_sans_musique.mp4" type="video/mp4">
+        </video>
 
         <div class="hero-divider">
           <span></span>
