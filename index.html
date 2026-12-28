@@ -219,6 +219,16 @@ h1{
 }
 
 .promo-image{aspect-ratio:1/1;}
+.promo-video{
+  height:auto;
+  background:#050505;
+  cursor:pointer;
+}
+.promo-video-link{
+  display:block;
+  border-radius:14px;
+  overflow:hidden;
+}
 .studio-image{aspect-ratio:16/8;}
 .studio-video{height:auto; background:#000;} 
 
@@ -790,10 +800,21 @@ footer{
           <span>(Clique, écoute, partage)</span>
         </div>
 
-        <a href="https://soundcloud.com/boyingtonremix" target="_blank" rel="noopener noreferrer">
-          <img class="promo-image"
-               src="cover-principal.jpg"
-               alt="Boyington Remix">
+        <a class="promo-video-link"
+           href="https://soundcloud.com/boyingtonremix"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Clique pour écouter Boyington Remix sur SoundCloud">
+          <video class="promo-image promo-video"
+                 autoplay
+                 muted
+                 loop
+                 playsinline
+                 preload="metadata"
+                 poster="cover-principal.jpg"
+                 aria-label="Animation de la couverture Boyington Remix">
+            <source src="boyington-cover-principal-animee.mp4" type="video/mp4">
+          </video>
         </a>
       </div>
 
