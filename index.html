@@ -802,8 +802,12 @@ footer{
 .djworld-entry-kicker{font-size:.72rem;letter-spacing:.22em;color:#d4af37;margin-bottom:7px;font-weight:bold;}
 .djworld-entry h2{color:#f1cd63;font-size:clamp(1.05rem,2.4vw,1.5rem);letter-spacing:.08em;margin-bottom:7px;}
 .djworld-entry p{color:#c9c9c9;line-height:1.55;font-size:.92rem;}
-.djworld-entry-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 20px;border:1px solid rgba(212,175,55,.65);border-radius:999px;color:#f1cd63;text-decoration:none;font-size:.82rem;font-weight:bold;letter-spacing:.06em;white-space:nowrap;background:rgba(212,175,55,.07);transition:.2s;}
-.djworld-entry-button:hover{background:rgba(212,175,55,.17);transform:translateY(-2px);}
+@keyframes djworldCuePulse{0%,100%{opacity:.72;transform:translateY(0)}50%{opacity:1;transform:translateY(4px)}}
+.djworld-cue{display:flex;flex-direction:column;align-items:center;gap:3px;margin:12px auto 0;color:#e8c65c;text-align:center;position:relative;z-index:2;}
+.djworld-cue-label{font-size:.68rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase;text-shadow:0 0 12px rgba(212,175,55,.42);}
+.djworld-cue-arrow{font-size:1.45rem;line-height:1;animation:djworldCuePulse 1.25s ease-in-out infinite;text-shadow:0 0 12px rgba(212,175,55,.65);}
+.djworld-entry-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 20px;border:1px solid rgba(212,175,55,.85);border-radius:999px;color:#f1cd63;text-decoration:none;font-size:.82rem;font-weight:bold;letter-spacing:.06em;white-space:nowrap;background:linear-gradient(110deg,rgba(212,175,55,.16),rgba(8,8,8,.88));box-shadow:0 0 18px rgba(212,175,55,.13);transition:.2s;}
+.djworld-entry-button:hover{background:rgba(212,175,55,.23);transform:translateY(-2px);box-shadow:0 0 24px rgba(212,175,55,.25);}
 @media(max-width:700px){.djworld-entry{align-items:flex-start;flex-direction:column;padding:19px;}.djworld-entry-button{width:100%;}}
 
 </style>
@@ -833,7 +837,11 @@ footer{
           <source src="Boyington_Remix_vinyle_boucle_sans_musique.mp4" type="video/mp4">
         </video>
 
-        <a href="dj-world.html" class="djworld-entry-button" style="margin:18px auto 8px; position:relative; z-index:2;">DÉCOUVRIR DJ WORLD <span aria-hidden="true">↗</span></a>
+        <div class="djworld-cue" aria-hidden="true">
+          <span class="djworld-cue-label">Une deuxième page à découvrir</span>
+          <span class="djworld-cue-arrow">⌄</span>
+        </div>
+        <a href="dj-world.html" class="djworld-entry-button" style="margin:4px auto 8px; position:relative; z-index:2;">DÉCOUVRIR DJ WORLD <span aria-hidden="true">↗</span></a>
 
         <div class="hero-divider">
           <span></span>
