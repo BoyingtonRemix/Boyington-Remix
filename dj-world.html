@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DJ World | Boyington Remix</title><meta name="description" content="DJ World by Boyington Remix. Top 100 DJs, actualités, technologies DJ et agenda électronique.">
+<meta name="robots" content="index,follow"><meta property="og:title" content="DJ World | Boyington Remix"><meta property="og:description" content="Le rendez-vous des DJs et de la musique électronique."><meta property="og:type" content="website">
+<style>
+:root{--gold:#d4af37;--gold2:#f1cd63;--bg:#050505;--panel:rgba(9,9,9,.94);--text:#f4f4f4;--muted:#bdbdbd;--line:rgba(212,175,55,.2)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,Helvetica,sans-serif;color:var(--text);background:linear-gradient(rgba(0,0,0,.84),rgba(0,0,0,.94)),url('background-boyington-remix.jpg') center/cover fixed no-repeat;min-height:100vh;padding:18px}
+.wrap{max-width:1180px;margin:auto}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 55px #0009}.topbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}.back{color:var(--gold2);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:11px 16px;font-size:.82rem}.brand{color:var(--gold2);letter-spacing:.13em;font-weight:bold;text-align:right;font-size:.82rem}
+.hero{text-align:center;padding:46px 22px;margin-bottom:20px;background:radial-gradient(ellipse at 50% 0,rgba(212,175,55,.15),transparent 65%),var(--panel)}.eyebrow{color:var(--gold);letter-spacing:.28em;font-size:.72rem;font-weight:bold}.hero h1{font-size:clamp(2.2rem,7vw,4.7rem);letter-spacing:.1em;color:var(--gold2);margin:14px 0 10px}.hero p{color:#ccc;line-height:1.6}.nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:24px}.nav a{color:var(--gold2);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:10px 15px;font-size:.8rem}
+section{margin-bottom:20px;padding:24px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}.section-head h2{font-size:clamp(1.2rem,3vw,1.7rem);color:var(--gold2);letter-spacing:.08em}.section-head p{font-size:.82rem;color:var(--muted);text-align:right}.intro{color:#c9c9c9;line-height:1.65;margin-bottom:18px}.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.tools input{flex:1;min-width:220px;background:#111;border:1px solid var(--line);border-radius:10px;color:white;padding:13px 14px;font-size:.95rem;outline:none}.count{color:var(--muted);font-size:.8rem;align-self:center}.ranking{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px}.rank-row{display:flex;align-items:center;gap:13px;min-height:45px;padding:8px 12px;background:linear-gradient(90deg,rgba(212,175,55,.055),rgba(255,255,255,.018));border:1px solid rgba(255,255,255,.055);border-radius:9px}.rank-num{color:var(--gold2);font-weight:bold;font-variant-numeric:tabular-nums;width:27px}.rank-name{font-size:.92rem}.rank-row:nth-child(-n+3){border-color:rgba(212,175,55,.28)}.source{margin-top:16px;color:#aaa;font-size:.78rem;line-height:1.6}.source a,.link-card a{color:var(--gold2)}.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}.tile h3{color:var(--gold2);margin-bottom:9px;font-size:1rem}.tile p{color:#bbb;line-height:1.55;font-size:.88rem;margin-bottom:12px}.tile a{color:var(--gold2);text-decoration:none;font-size:.86rem}.footer{text-align:center;color:#888;font-size:.78rem;padding:20px 8px 10px}.footer strong{color:var(--gold2)}
+@media(max-width:700px){body{padding:10px}.ranking,.tiles{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.section-head p{text-align:left}.hero{padding:34px 16px}section{padding:17px}}
+</style></head><body><div class="wrap">
+<div class="topbar"><a class="back" href="index.html">← RETOUR AU SITE BOYINGTON</a><div class="brand">BOYINGTON REMIX</div></div>
+<header class="hero panel"><div class="eyebrow">THE INTERNATIONAL DJ UNIVERSE</div><h1>DJ WORLD</h1><p>Le rendez-vous des DJs, des nouveautés électroniques et des technologies audio.</p><nav class="nav"><a href="#top100">TOP 100 DJs</a><a href="#actualites">ACTUALITÉS</a><a href="#technologies">TECHNOLOGIES</a><a href="#agenda">AGENDA</a><a href="#selection">SÉLECTION BOYINGTON</a></nav></header>
+<section class="panel" id="top100"><div class="section-head"><h2>DJ MAG · TOP 100 DJs 2026</h2><p>Classement annuel, édition 2026</p></div><p class="intro">Retrouve les 100 DJs classés par le vote du public dans l’édition 2026 du Top 100 DJ Mag. Classement présenté sans vignettes pour une lecture claire.</p><div class="tools"><input id="djSearch" type="search" placeholder="Rechercher un DJ..." aria-label="Rechercher un DJ"><span class="count" id="djCount">100 DJs</span></div><ol class="ranking" id="ranking"><li class="rank-row"><span class="rank-num">01</span><span class="rank-name">David Guetta</span></li>
+<li class="rank-row"><span class="rank-num">02</span><span class="rank-name">Martin Garrix</span></li>
+<li class="rank-row"><span class="rank-num">03</span><span class="rank-name">Anyma</span></li>
+<li class="rank-row"><span class="rank-num">04</span><span class="rank-name">Alok</span></li>
+<li class="rank-row"><span class="rank-num">05</span><span class="rank-name">Dimitri Vegas &amp; Like Mike</span></li>
+<li class="rank-row"><span class="rank-num">06</span><span class="rank-name">Charlotte de Witte</span></li>
+<li class="rank-row"><span class="rank-num">07</span><span class="rank-name">Armin van Buuren</span></li>
+<li class="rank-row"><span class="rank-num">08</span><span class="rank-name">Timmy Trumpet</span></li>
+<li class="rank-row"><span class="rank-num">09</span><span class="rank-name">FISHER</span></li>
+<li class="rank-row"><span class="rank-num">10</span><span class="rank-name">Vintage Culture</span></li>
+<li class="rank-row"><span class="rank-num">11</span><span class="rank-name">Calvin Harris</span></li>
+<li class="rank-row"><span class="rank-num">12</span><span class="rank-name">Don Diablo</span></li>
+<li class="rank-row"><span class="rank-num">13</span><span class="rank-name">Peggy Gou</span></li>
+<li class="rank-row"><span class="rank-num">14</span><span class="rank-name">Black Coffee</span></li>
+<li class="rank-row"><span class="rank-num">15</span><span class="rank-name">Afrojack</span></li>
+<li class="rank-row"><span class="rank-num">16</span><span class="rank-name">Fred again..</span></li>
+<li class="rank-row"><span class="rank-num">17</span><span class="rank-name">Lost Frequencies</span></li>
+<li class="rank-row"><span class="rank-num">18</span><span class="rank-name">Steve Aoki</span></li>
+<li class="rank-row"><span class="rank-num">19</span><span class="rank-name">KSHMR</span></li>
+<li class="rank-row"><span class="rank-num">20</span><span class="rank-name">W&amp;W</span></li>
+<li class="rank-row"><span class="rank-num">21</span><span class="rank-name">Reinier Zonneveld</span></li>
+<li class="rank-row"><span class="rank-num">22</span><span class="rank-name">Tiësto</span></li>
+<li class="rank-row"><span class="rank-num">23</span><span class="rank-name">Carl Cox</span></li>
+<li class="rank-row"><span class="rank-num">24</span><span class="rank-name">John Summit</span></li>
+<li class="rank-row"><span class="rank-num">25</span><span class="rank-name">Skrillex</span></li>
+<li class="rank-row"><span class="rank-num">26</span><span class="rank-name">Indira Paganotto</span></li>
+<li class="rank-row"><span class="rank-num">27</span><span class="rank-name">Nicky Romero</span></li>
+<li class="rank-row"><span class="rank-num">28</span><span class="rank-name">The Martinez Brothers</span></li>
+<li class="rank-row"><span class="rank-num">29</span><span class="rank-name">Hardwell</span></li>
+<li class="rank-row"><span class="rank-num">30</span><span class="rank-name">Illenium</span></li>
+<li class="rank-row"><span class="rank-num">31</span><span class="rank-name">Keinemusik</span></li>
+<li class="rank-row"><span class="rank-num">32</span><span class="rank-name">Alan Walker</span></li>
+<li class="rank-row"><span class="rank-num">33</span><span class="rank-name">Jamie Jones</span></li>
+<li class="rank-row"><span class="rank-num">34</span><span class="rank-name">Swedish House Mafia</span></li>
+<li class="rank-row"><span class="rank-num">35</span><span class="rank-name">Paul van Dyk</span></li>
+<li class="rank-row"><span class="rank-num">36</span><span class="rank-name">Korolova</span></li>
+<li class="rank-row"><span class="rank-num">37</span><span class="rank-name">Michael Bibi</span></li>
+<li class="rank-row"><span class="rank-num">38</span><span class="rank-name">Dom Dolla</span></li>
+<li class="rank-row"><span class="rank-num">39</span><span class="rank-name">Oliver Heldens</span></li>
+<li class="rank-row"><span class="rank-num">40</span><span class="rank-name">Josh Baker</span></li>
+<li class="rank-row"><span class="rank-num">41</span><span class="rank-name">Solomun</span></li>
+<li class="rank-row"><span class="rank-num">42</span><span class="rank-name">Mahmut Orhan</span></li>
+<li class="rank-row"><span class="rank-num">43</span><span class="rank-name">Claptone</span></li>
+<li class="rank-row"><span class="rank-num">44</span><span class="rank-name">Joel Corry</span></li>
+<li class="rank-row"><span class="rank-num">45</span><span class="rank-name">R3HAB</span></li>
+<li class="rank-row"><span class="rank-num">46</span><span class="rank-name">Mochakk</span></li>
+<li class="rank-row"><span class="rank-num">47</span><span class="rank-name">Amelie Lens</span></li>
+<li class="rank-row"><span class="rank-num">48</span><span class="rank-name">HUGEL</span></li>
+<li class="rank-row"><span class="rank-num">49</span><span class="rank-name">Lilly Palmer</span></li>
+<li class="rank-row"><span class="rank-num">50</span><span class="rank-name">GORDO</span></li>
+<li class="rank-row"><span class="rank-num">51</span><span class="rank-name">James Hype</span></li>
+<li class="rank-row"><span class="rank-num">52</span><span class="rank-name">Maddix</span></li>
+<li class="rank-row"><span class="rank-num">53</span><span class="rank-name">Marshmello</span></li>
+<li class="rank-row"><span class="rank-num">54</span><span class="rank-name">Zedd</span></li>
+<li class="rank-row"><span class="rank-num">55</span><span class="rank-name">Mau P</span></li>
+<li class="rank-row"><span class="rank-num">56</span><span class="rank-name">Alesso</span></li>
+<li class="rank-row"><span class="rank-num">57</span><span class="rank-name">Boris Brejcha</span></li>
+<li class="rank-row"><span class="rank-num">58</span><span class="rank-name">Bassjackers</span></li>
+<li class="rank-row"><span class="rank-num">59</span><span class="rank-name">Chris Stassy</span></li>
+<li class="rank-row"><span class="rank-num">60</span><span class="rank-name">DJ Snake</span></li>
+<li class="rank-row"><span class="rank-num">61</span><span class="rank-name">Miss Monique</span></li>
+<li class="rank-row"><span class="rank-num">62</span><span class="rank-name">Eric Prydz</span></li>
+<li class="rank-row"><span class="rank-num">63</span><span class="rank-name">ATB</span></li>
+<li class="rank-row"><span class="rank-num">64</span><span class="rank-name">Sara Landry</span></li>
+<li class="rank-row"><span class="rank-num">65</span><span class="rank-name">Kölsch</span></li>
+<li class="rank-row"><span class="rank-num">66</span><span class="rank-name">Ben Nicky</span></li>
+<li class="rank-row"><span class="rank-num">67</span><span class="rank-name">Sub Zero Project</span></li>
+<li class="rank-row"><span class="rank-num">68</span><span class="rank-name">Joseph Capriati</span></li>
+<li class="rank-row"><span class="rank-num">69</span><span class="rank-name">Liu</span></li>
+<li class="rank-row"><span class="rank-num">70</span><span class="rank-name">ARTBAT</span></li>
+<li class="rank-row"><span class="rank-num">71</span><span class="rank-name">Vini Vici</span></li>
+<li class="rank-row"><span class="rank-num">72</span><span class="rank-name">Wade</span></li>
+<li class="rank-row"><span class="rank-num">73</span><span class="rank-name">Nora En Pure</span></li>
+<li class="rank-row"><span class="rank-num">74</span><span class="rank-name">B Jones</span></li>
+<li class="rank-row"><span class="rank-num">75</span><span class="rank-name">Shimza</span></li>
+<li class="rank-row"><span class="rank-num">76</span><span class="rank-name">Quintino</span></li>
+<li class="rank-row"><span class="rank-num">77</span><span class="rank-name">Lucas &amp; Steve</span></li>
+<li class="rank-row"><span class="rank-num">78</span><span class="rank-name">Giuseppe Ottaviani</span></li>
+<li class="rank-row"><span class="rank-num">79</span><span class="rank-name">Padre Guilherme</span></li>
+<li class="rank-row"><span class="rank-num">80</span><span class="rank-name">Sonny Fodera</span></li>
+<li class="rank-row"><span class="rank-num">81</span><span class="rank-name">Deborah De Luca</span></li>
+<li class="rank-row"><span class="rank-num">82</span><span class="rank-name">Nico Moreno</span></li>
+<li class="rank-row"><span class="rank-num">83</span><span class="rank-name">Ferry Corsten</span></li>
+<li class="rank-row"><span class="rank-num">84</span><span class="rank-name">Cloonee</span></li>
+<li class="rank-row"><span class="rank-num">85</span><span class="rank-name">Mosimann</span></li>
+<li class="rank-row"><span class="rank-num">86</span><span class="rank-name">PAWSA</span></li>
+<li class="rank-row"><span class="rank-num">87</span><span class="rank-name">Above &amp; Beyond</span></li>
+<li class="rank-row"><span class="rank-num">88</span><span class="rank-name">Marnik</span></li>
+<li class="rank-row"><span class="rank-num">89</span><span class="rank-name">The Chainsmokers</span></li>
+<li class="rank-row"><span class="rank-num">90</span><span class="rank-name">Plastik Funk</span></li>
+<li class="rank-row"><span class="rank-num">91</span><span class="rank-name">deadmau5</span></li>
+<li class="rank-row"><span class="rank-num">92</span><span class="rank-name">MATTN</span></li>
+<li class="rank-row"><span class="rank-num">93</span><span class="rank-name">Nils van Zandt</span></li>
+<li class="rank-row"><span class="rank-num">94</span><span class="rank-name">Prospa</span></li>
+<li class="rank-row"><span class="rank-num">95</span><span class="rank-name">Yousuke Yukimatsu</span></li>
+<li class="rank-row"><span class="rank-num">96</span><span class="rank-name">Cuebrick</span></li>
+<li class="rank-row"><span class="rank-num">97</span><span class="rank-name">Marlon Hoffstadt</span></li>
+<li class="rank-row"><span class="rank-num">98</span><span class="rank-name">Honey Dijon</span></li>
+<li class="rank-row"><span class="rank-num">99</span><span class="rank-name">DubVision</span></li>
+<li class="rank-row"><span class="rank-num">100</span><span class="rank-name">KI:KI</span></li></ol><p class="source">Source du classement : <a href="https://www.djmagitalia.com/dj-mag-top-100-djs-2026-la-classifica/" target="_blank" rel="noopener noreferrer">DJ Mag Italia, Top 100 DJs 2026</a>. Le classement est publié annuellement. La liste sera à actualiser lors de la prochaine édition officielle.</p></section>
+<section class="panel" id="actualites"><div class="section-head"><h2>DJ WORLD · ACTUALITÉS</h2><p>Sources internationales</p></div><div class="tiles"><article class="tile"><h3>DJ Mag</h3><p>Actualités, classements, interviews et tendances de la scène électronique.</p><a href="https://djmag.com/" target="_blank" rel="noopener noreferrer">Consulter DJ Mag ↗</a></article><article class="tile"><h3>1001Tracklists</h3><p>Tracklists de sets, nouveautés jouées par les DJs et découvertes musicales.</p><a href="https://www.1001tracklists.com/" target="_blank" rel="noopener noreferrer">Explorer les tracklists ↗</a></article><article class="tile"><h3>EDM.com</h3><p>Actualités internationales autour de la musique électronique et des artistes.</p><a href="https://edm.com/" target="_blank" rel="noopener noreferrer">Lire EDM.com ↗</a></article><article class="tile"><h3>Beatportal</h3><p>Nouveautés, labels, sorties et culture des musiques électroniques.</p><a href="https://www.beatportal.com/" target="_blank" rel="noopener noreferrer">Visiter Beatportal ↗</a></article></div></section>
+<section class="panel" id="technologies"><div class="section-head"><h2>DJ TECHNOLOGIES</h2><p>Matériel, logiciels et audio</p></div><div class="tiles"><article class="tile"><h3>AlphaTheta / Pioneer DJ</h3><p>Équipements DJ, lecteurs, tables de mixage et nouveautés de la marque.</p><a href="https://alphatheta.com/" target="_blank" rel="noopener noreferrer">Site officiel ↗</a></article><article class="tile"><h3>rekordbox</h3><p>Logiciel de préparation musicale, gestion de bibliothèque et performance DJ.</p><a href="https://rekordbox.com/" target="_blank" rel="noopener noreferrer">Site officiel ↗</a></article><article class="tile"><h3>Serato</h3><p>Solutions DJ, performance, effets et outils de préparation.</p><a href="https://serato.com/" target="_blank" rel="noopener noreferrer">Site officiel ↗</a></article><article class="tile"><h3>Native Instruments</h3><p>Outils de production, instruments virtuels et solutions pour DJs.</p><a href="https://www.native-instruments.com/" target="_blank" rel="noopener noreferrer">Site officiel ↗</a></article></div></section>
+<section class="panel" id="agenda"><div class="section-head"><h2>AGENDA ÉLECTRONIQUE</h2><p>Festivals et rendez-vous majeurs</p></div><div class="tiles"><article class="tile"><h3>Tomorrowland</h3><p>Festival international de musique électronique en Belgique.</p><a href="https://www.tomorrowland.com/" target="_blank" rel="noopener noreferrer">Dates et informations ↗</a></article><article class="tile"><h3>Amsterdam Dance Event</h3><p>Conférences, rencontres professionnelles et événements électroniques à Amsterdam.</p><a href="https://www.amsterdam-dance-event.nl/" target="_blank" rel="noopener noreferrer">Programme officiel ↗</a></article><article class="tile"><h3>Ultra Music Festival</h3><p>Festival de musique électronique organisé à Miami.</p><a href="https://ultramusicfestival.com/" target="_blank" rel="noopener noreferrer">Informations officielles ↗</a></article><article class="tile"><h3>International Music Summit</h3><p>Rencontres et analyses de l’industrie de la musique électronique.</p><a href="https://www.internationalmusicsummit.com/" target="_blank" rel="noopener noreferrer">Site officiel ↗</a></article></div></section>
+<section class="panel" id="selection"><div class="section-head"><h2>BOYINGTON SELECTION</h2><p>L’espace éditorial Boyington Remix</p></div><p class="intro">Cet espace est prévu pour mettre en avant tes coups de cœur, tes découvertes, tes remixes et les artistes que tu souhaites partager. Il pourra accueillir tes sélections au fil des mises à jour.</p><a class="back" href="https://soundcloud.com/boyingtonremix" target="_blank" rel="noopener noreferrer">ÉCOUTER BOYINGTON REMIX ↗</a></section>
+<footer class="footer"><strong>BOYINGTON REMIX · DJ WORLD</strong><br>Une page indépendante du site principal. Production, mix et vision : Boyington.</footer>
+</div><script>
+const search=document.getElementById('djSearch'),rows=[...document.querySelectorAll('.rank-row')],count=document.getElementById('djCount');
+search.addEventListener('input',()=>{const q=search.value.trim().toLocaleLowerCase('fr');let n=0;rows.forEach(row=>{const show=row.querySelector('.rank-name').textContent.toLocaleLowerCase('fr').includes(q);row.hidden=!show;if(show)n++;});count.textContent=n+' DJ'+(n>1?'s':'');});
+</script></body></html>
